@@ -1,11 +1,20 @@
-title: Ryan Burns # website title here
-logo: "/images/Ryan_Headshot.jpg?raw=true" # photo or logo) here
-description: > # your text below (remove <br> elements if you don't need line breaks)
-  Data Scientist with Healthcare domain expertise specializing in ML and AI.
-  <br><br>
-  MS in Data Science, Artificial Intelligence specialization, Northwestern University '22.
-  <br><br>
-  <a href="https://github.com/ryanmburns93/" target="_blank">View My GitHub Profile</a>
-  
-theme: jekyll-theme-minimal
+title: Ryan Burns
+description: Data scientist and AI engineer. Custom transformers, predictive modeling, data pipelines, and applications.
+url: https://ryanmburns93.github.io
+email: ryanmburns93@gmail.com
+github_profile: https://github.com/ryanmburns93
+image: /images/Headshot.jpg
+resume_pdf: /pdf/Ryan Burns Resume 2026.pdf
 google_analytics: G-FRX1KQFP64
+
+plugins:
+  - jekyll-seo-tag
+
+# One Markdown file per project in _projects/. See README.md.
+collections:
+  projects:
+    output: false
+
+exclude:
+  - README.md
+  - LICENSE

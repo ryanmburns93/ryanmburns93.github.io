@@ -1,0 +1,23 @@
+<section class="pathway" aria-labelledby="pathway-title">
+  <div class="wrap">
+    <div class="pathway-intro">
+      <h2 id="pathway-title">How a transformer pays attention</h2>
+      <p>To predict the next item in a sequence, it weighs everything that came before. Here the sequence is a patient’s care, but it could be words, clicks, or sensor readings. <span class="needs-js" hidden>Choose an event to see what it draws on.</span></p>
+    </div>
+    <div class="sequence">
+      <svg class="arcs" aria-hidden="true"></svg>
+      <ol>
+        <li><button type="button">Primary care visit</button></li>
+        <li><button type="button">Knee X-ray</button></li>
+        <li><button type="button">Physical therapy</button></li>
+        <li><button type="button">Flu shot</button></li>
+        <li><button type="button">Joint injection</button></li>
+        <li><button type="button">Knee MRI</button></li>
+        <li><button type="button">Surgeon consult</button></li>
+        <li><button type="button" class="predicted">Knee surgery <span>predicted</span></button></li>
+      </ol>
+    </div>
+    <p class="readout" aria-live="polite">“Knee surgery” draws most on “Knee MRI” and least on “Flu shot”.</p>
+    <p class="note">Made-up example with illustrative weights. No patient data or real model output.</p>
+  </div>
+</section>

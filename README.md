@@ -1,51 +1,35 @@
-## Developer Portfolio Landing Page Template
+# ryanmburns93.github.io
 
-### Introduction
+Ryan Burns's portfolio, built with Jekyll and published by GitHub Pages from `master`.
 
-Use this template if you need a quick developer / data science portfolio! Based on a Minimal Jekyll theme for GitHub Pages.
+## Add or edit a project
 
-<img src="images/demo.gif?raw=true"/>
-
-### Installation
-
-See full step by step tutorial [on Medium](https://medium.com/@evanca/set-up-your-portfolio-website-in-less-than-10-minutes-with-github-pages-d0efa8ff56fd).
-___
-
-You can use the editor on GitHub to maintain and preview the content for your website in Markdown files.
-
-Whenever you commit to this repository, GitHub Pages will run [Jekyll](https://jekyllrb.com/) to rebuild the pages in your site, from the content in your Markdown files.
-
-### Markdown
-
-Markdown is a lightweight and easy-to-use syntax for styling your writing. It includes conventions for
+Each project is one Markdown file in `_projects/`:
 
 ```markdown
-Syntax highlighted code block
-
-# Header 1
-## Header 2
-### Header 3
-
-- Bulleted
-- List
-
-1. Numbered
-2. List
-
-**Bold** and _Italic_ and `Code` text
-
-[Link](url) and ![Image](src)
+---
+title: Project name
+group: language-models   # an id from _data/groups.yml
+order: 1                 # position within its group
+impact: "One line shown before the project is opened."
+tools: Python and SQL    # optional
+context: One line on the use case.               # optional
+repo: https://github.com/ryanmburns93/example   # optional
+---
+Details in Markdown.
 ```
 
-For more details see [GitHub Flavored Markdown](https://guides.github.com/features/mastering-markdown/).
+The file name becomes the link: `_projects/mini-bert.md` opens at `/#mini-bert`.
 
-### Roadmap
+## Everything else
 
-See the [open issues](https://github.com/evanca/quick-portfolio/issues) for a list of proposed features (and known issues).
-___
+- Capabilities and their skills: `_data/groups.yml`
+- Resume page: `resume.html`. The PDF path is `resume_pdf` in `_config.yml`.
+- Home page illustration: `_includes/pathway.html` and `assets/js/pathway.js`
+- Colors, type, and layout: `assets/css/site.css`
 
-### References
+## Preview locally
 
-[1] Jekyll theme "Minimal" for GitHub Pages: https://github.com/pages-themes/minimal (CC0 1.0 Universal License)
-<br>[2] Dummy photo via: https://pixabay.com/photos/man-male-adult-person-caucasian-1209494/ (Pixabay License)
-<br>[3] Dummy thumbnail image created by rawpixel.com: https://www.freepik.com/free-vector/set-elements-infographic_2807573.htm (Standard Freepik License)
+With Ruby installed: `gem install jekyll jekyll-seo-tag`, then `jekyll serve`.
+
+Originally based on [quick-portfolio](https://github.com/evanca/quick-portfolio). Typeface: Archivo (SIL Open Font License).

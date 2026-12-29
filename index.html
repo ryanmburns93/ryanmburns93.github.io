@@ -1,0 +1,44 @@
+---
+layout: default
+title: Project Portfolio
+---
+<section class="hero"><div class="wrap">
+  <div>
+    <h1>Ryan Burns takes AI models from raw data to production.</h1>
+    <p class="lede">I’m a data scientist and AI engineer. I design and train models, build the pipelines that feed them, and ship the tools that put them to use.</p>
+    <p class="hero-links"><a class="button" href="{{ '/resume' | relative_url }}">Read my resume</a> <a href="mailto:{{ site.email }}">Email me</a></p>
+  </div>
+  <img src="{{ '/images/Headshot.jpg' | relative_url }}" width="421" height="498" alt="Ryan Burns">
+</div></section>
+
+<div class="wrap">
+{% for group in site.data.groups %}
+  <section class="group" aria-labelledby="{{ group.id }}">
+    <div class="group-head">
+      <h2 id="{{ group.id }}">{{ group.name }}</h2>
+      <p>{{ group.about }}</p>
+      <p class="skills">{{ group.skills }}</p>
+    </div>
+    <div class="projects">
+    {% assign projects = site.projects | where: "group", group.id | sort: "order" %}
+    {% for project in projects %}
+      <details class="project" id="{{ project.id | split: '/' | last }}">
+        <summary>
+          <h3>{{ project.title }}</h3>
+          <span class="impact">{{ project.impact }}</span>
+        </summary>
+        <div class="project-body">
+          {{ project.content | markdownify }}
+          {% if project.context %}<p><strong>Use case</strong> {{ project.context }}</p>{% endif %}
+          {% if project.tools %}<p class="tools"><strong>Built with</strong> {{ project.tools }}</p>{% endif %}
+          {% if project.repo %}<p><a href="{{ project.repo }}">View the code on GitHub</a></p>{% endif %}
+        </div>
+      </details>
+    {% endfor %}
+    </div>
+  </section>
+{% endfor %}
+</div>
+
+{% include pathway.html %}
+<script src="{{ '/assets/js/pathway.js' | relative_url }}" defer></script>
