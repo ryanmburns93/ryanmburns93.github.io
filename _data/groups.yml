@@ -1,0 +1,14 @@
+# Sections of the home page, in display order.
+# A project joins a section through the `group` value in its front matter.
+- id: certilytics
+  name: Certilytics
+  role: Data Scientist
+  dates: Mar 2023 – May 2026
+  about: Predictive analytics for healthcare
+- id: air
+  name: AIR Communities
+  role: Innovation & Automation Associate
+  dates: Nov 2021 – Mar 2023
+  about: Apartment REIT with 96 communities in 12 states
+- id: personal
+  name: Personal projects
