@@ -48,9 +48,16 @@ a:hover { text-decoration-thickness: 2px; }
 .site-footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem 2rem; padding-block: 2rem; }
 .site-footer p { margin: 0; }
 
+.home .site-footer { margin-top: 0; }
+
 /* Hero */
-.hero { display: grid; grid-template-columns: 1fr 15rem; gap: 4rem; align-items: end; padding-top: 2.5rem; }
-.hero > div { padding-bottom: 3rem; }
+.hero { background: var(--deep); color: #fff; }
+.hero .wrap { display: grid; grid-template-columns: 1fr 15rem; gap: 4rem; align-items: end; padding-top: 4rem; }
+.hero .wrap > div { padding-bottom: 4rem; }
+.hero a { color: #fff; }
+.hero .button { background: #fff; color: var(--deep); }
+.hero .button:hover { background: var(--tint); }
+.hero :focus-visible { outline-color: #fff; }
 .hero h1 { font-size: clamp(2.25rem, 5.4vw, 4rem); font-weight: 750; font-stretch: 112%; line-height: 1.04; letter-spacing: -0.02em; }
 .lede { max-width: 36rem; margin: 1.5rem 0 1.75rem; font-size: 1.1875rem; }
 .hero-links { margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.5rem; }
@@ -59,7 +66,7 @@ a:hover { text-decoration-thickness: 2px; }
 .button:hover { background: var(--ink); }
 
 /* Pathway illustration */
-.pathway { background: var(--deep); color: #fff; padding-block: 3rem 2.5rem; }
+.pathway { background: var(--deep); color: #fff; margin-top: 5rem; padding-block: 3rem 2.5rem; }
 .pathway-intro { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 4rem; align-items: start; }
 .pathway h2 { font-size: 1.625rem; font-stretch: 108%; }
 .pathway-intro p { margin: 0; }
@@ -83,9 +90,10 @@ a:hover { text-decoration-thickness: 2px; }
 .note { margin: 0; font-size: 0.9375rem; color: #cfe6ef; }
 
 /* Projects */
-.group { display: grid; grid-template-columns: 15rem 1fr; gap: 1.5rem 4rem; padding-top: 4.5rem; }
+.group { display: grid; grid-template-columns: 17rem 1fr; gap: 1.5rem 4rem; padding-top: 4.5rem; }
 .group h2 { font-size: 1.625rem; font-stretch: 108%; }
 .group-head p { margin: 0.6rem 0 0; color: var(--muted); font-size: 1rem; line-height: 1.5; }
+.group-head .skills { color: var(--ink); font-weight: 600; }
 .projects { border-top: 3px solid var(--blue); }
 .project { border-bottom: 1px solid var(--rule); scroll-margin-top: 1rem; }
 .project summary { position: relative; list-style: none; cursor: pointer; padding: 1.35rem 3rem 1.35rem 0; }
@@ -119,8 +127,8 @@ a:hover { text-decoration-thickness: 2px; }
 .resume dd { margin: 0 0 1rem; }
 
 @media (max-width: 860px) {
-  .hero { grid-template-columns: 1fr; gap: 0; padding-top: 1rem; }
-  .hero > div { padding-bottom: 2rem; }
+  .hero .wrap { grid-template-columns: 1fr; gap: 0; padding-top: 2.5rem; }
+  .hero .wrap > div { padding-bottom: 2rem; }
   .hero img { width: 10rem; }
   .pathway-intro, .group, .resume section { grid-template-columns: 1fr; }
   .group { padding-top: 3.5rem; }

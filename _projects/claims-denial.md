@@ -1,14 +1,13 @@
 ---
-title: Health insurance claims denial neural network
-group: certilytics
+title: Custom transformer classifiers in production
+group: language-models
 order: 2
-impact: "Put custom transformers into production that predict which claims will be denied, and why."
+impact: "Designed transformer architectures for complex, multi-dimensional records and led them through to daily batch inference."
+context: "Predicting which health insurance claims will be denied, and why."
 tools: MLflow and AWS
 ---
-Unpredictable claim denials strain provider finances, and standard models often struggle with the multi-dimensional relationships in medical billing data. I designed custom transformer architectures to flag likely denials, and the reasons behind them, before they reach the bottom line.
+Standard models often struggle with multi-dimensional relationships in this kind of data, so I designed custom architectures around them.
 
-I led the end-to-end deployment for daily batch inference:
-
-- **Two predictions:** the models handle both denial versus approval and the specific denial reason.
-- **Managed lifecycle:** MLflow tracks experiments and versions, and AWS provides the infrastructure.
-- **Less manual review:** automated flags let teams step in early.
+- **Two prediction tasks:** the models handle both a binary outcome and a multi-class reason for it.
+- **Deployment:** I led the end-to-end release to production for daily batch inference.
+- **Lifecycle:** MLflow tracks experiments and versions, and AWS provides the infrastructure.

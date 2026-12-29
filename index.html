@@ -2,24 +2,22 @@
 layout: default
 title: Project Portfolio
 ---
-<section class="hero wrap">
+<section class="hero"><div class="wrap">
   <div>
-    <h1>Ryan Burns builds models that read healthcare claims.</h1>
-    <p class="lede">I’m a data scientist specializing in machine learning and AI, with deep experience in healthcare. I hold an MS in Data Science, with a specialization in artificial intelligence, from Northwestern University.</p>
+    <h1>Ryan Burns takes AI models from raw data to production.</h1>
+    <p class="lede">I’m a data scientist and AI engineer. I design and train models, build the pipelines that feed them, and ship the tools that put them to use.</p>
     <p class="hero-links"><a class="button" href="{{ '/resume' | relative_url }}">Read my resume</a> <a href="mailto:{{ site.email }}">Email me</a></p>
   </div>
   <img src="{{ '/images/Headshot.jpg' | relative_url }}" width="421" height="498" alt="Ryan Burns">
-</section>
-
-{% include pathway.html %}
+</div></section>
 
 <div class="wrap">
 {% for group in site.data.groups %}
   <section class="group" aria-labelledby="{{ group.id }}">
     <div class="group-head">
       <h2 id="{{ group.id }}">{{ group.name }}</h2>
-      {% if group.role %}<p>{{ group.role }}<br>{{ group.dates }}</p>{% endif %}
-      {% if group.about %}<p>{{ group.about }}</p>{% endif %}
+      <p>{{ group.about }}</p>
+      <p class="skills">{{ group.skills }}</p>
     </div>
     <div class="projects">
     {% assign projects = site.projects | where: "group", group.id | sort: "order" %}
@@ -31,6 +29,7 @@ title: Project Portfolio
         </summary>
         <div class="project-body">
           {{ project.content | markdownify }}
+          {% if project.context %}<p><strong>Use case</strong> {{ project.context }}</p>{% endif %}
           {% if project.tools %}<p class="tools"><strong>Built with</strong> {{ project.tools }}</p>{% endif %}
           {% if project.repo %}<p><a href="{{ project.repo }}">View the code on GitHub</a></p>{% endif %}
         </div>
@@ -40,4 +39,6 @@ title: Project Portfolio
   </section>
 {% endfor %}
 </div>
+
+{% include pathway.html %}
 <script src="{{ '/assets/js/pathway.js' | relative_url }}" defer></script>

@@ -1,8 +1,9 @@
 ---
-title: NLP miniature BERT model case study
-group: personal
-order: 1
-impact: "Pretrained small BERT models on company research documents to sort client requests by topic."
+title: Pretraining small BERT models for a specialist domain
+group: language-models
+order: 3
+impact: "Pretrained miniature masked language models on domain vocabulary, then fine-tuned them to classify text."
+context: "Sorting client consultation requests by topic at a service-based business."
 repo: https://github.com/ryanmburns93/NLP_Case_Study
 ---
-This case study looks at building NLP applications in a low-resource corporate environment with a client-centric, service-based business model. I pretrained miniature BERT masked language models on domain-adapted vocabulary from client-facing research documents. When fine-tuned to categorize client consultation requests by topic, they showed light improvements over the baseline.
+This case study looks at how far NLP can go with few resources. I pretrained miniature BERT masked language models on domain-adapted vocabulary from research documents, then fine-tuned them for topic classification. They showed light improvements over the baseline.

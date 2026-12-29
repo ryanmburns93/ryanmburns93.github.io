@@ -1,8 +1,9 @@
 ---
-title: Recording and transcription web scraping toolkit
-group: personal
+title: Multi-platform recording and transcript collection
+group: data-engineering
 order: 2
-impact: "Automated the collection of video recordings, metadata, and transcripts across platforms."
+impact: "Automated gathering video, metadata, and transcripts from a variety of platforms."
+context: "Keeping records of client calls across a territory of hundreds of clients."
 repo: https://github.com/ryanmburns93/web_scraping_tools
 ---
-The toolkit works with a variety of video conference, video hosting, and transcription platforms. I used it myself during four years in client relationship management, remotely supporting a territory of hundreds of clients.
+The toolkit works with a variety of video conference, video hosting, and transcription platforms. I used it in my own work for client relationship management.

@@ -1,12 +1,14 @@
 ---
-title: CoStar property data scraping
-group: air
-order: 2
-impact: "Collected 34,000+ data points on 850+ competitor properties in under eight minutes, down from weeks."
+title: High-speed scraping and ETL
+group: data-engineering
+order: 1
+impact: "Collected, cleaned, and loaded 34,000+ data points in under eight minutes, down from weeks by hand."
+context: "Competitive research on 850+ apartment properties."
 repo: https://github.com/ryanmburns93/CoStar_Property_Data_Scraping
 ---
-To support competitive analysis, I built a scraping and ETL toolkit that gathered more than 40 attributes for each of 850+ apartment properties. It replaced a fragmented manual research process.
+I built a toolkit that gathers more than 40 attributes per record and carries them from raw collection to validated storage in one run.
 
-Validation layers cleansed and formatted the data before loading it into internal storage, ready for the analytics team.
+- Request logic handles high-volume extraction with low latency.
+- Validation layers clean and format the data before it is loaded.
 
-When CoStar updated its terms of use to restrict scraping, I led the move to other sources for similar data, which kept the business in compliance.
+When the source updated its terms of use to restrict scraping, I led the move to other sources for similar data, which kept the work in compliance.

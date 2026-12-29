@@ -15,7 +15,7 @@
     gtag('config', '{{ site.google_analytics }}');
   </script>
 </head>
-<body>
+<body{% if page.url == '/' %} class="home"{% endif %}>
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header wrap">
     <a class="site-name" href="{{ '/' | relative_url }}">Ryan Burns</a>

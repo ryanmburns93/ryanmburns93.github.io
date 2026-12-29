@@ -1,14 +1,15 @@
 ---
-title: Future lease projection application
-group: air
+title: Forecasting engine and desktop app
+group: apps
 order: 1
-impact: "Replaced a single-property Excel process with a Python app, cutting calculation time from hours to seconds."
+impact: "Replaced an overloaded spreadsheet with a Python app, cutting calculation time from hours to seconds."
+context: "Budget and lease projections across about 100 apartment properties."
 tools: Python, Tkinter, PyInstaller, and SQL
 ---
-The existing Excel tool took nearly an hour per property and couldn't handle unit-level data for the full portfolio of about 100 properties. I was asked to build something that could run budget and forecast scenarios across all of them.
+The spreadsheet took nearly an hour per property and couldn't handle detailed data for the full portfolio.
 
-- I wrote a Python engine for the unit-level calculations that had overwhelmed the spreadsheet.
-- I added a Tkinter interface and packaged it as an executable, so non-technical staff could run scenarios on demand.
-- Results went straight into SQL tables for the Decision Support team.
+- I wrote a Python engine for the unit-level calculations.
+- I added a graphical interface and packaged it as an executable, so non-technical staff could run scenarios on demand.
+- Results went straight into SQL tables for analysts to use.
 
-The app extended the forecast horizon and let the organization analyze far more scenarios.
+The app extended the forecast horizon and made it practical to compare far more scenarios.

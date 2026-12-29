@@ -1,14 +1,18 @@
-# Sections of the home page, in display order.
-# A project joins a section through the `group` value in its front matter.
-- id: certilytics
-  name: Certilytics
-  role: Data Scientist
-  dates: Mar 2023 – May 2026
-  about: Predictive analytics for healthcare
-- id: air
-  name: AIR Communities
-  role: Innovation & Automation Associate
-  dates: Nov 2021 – Mar 2023
-  about: Apartment REIT with 96 communities in 12 states
-- id: personal
-  name: Personal projects
+# Capabilities shown on the home page, in display order.
+# A project joins one through the `group` value in its front matter.
+- id: language-models
+  name: Transformers and language models
+  about: Designing, pretraining, and fine-tuning custom architectures, then running them in production.
+  skills: PyTorch, TensorFlow, Hugging Face, distributed training, custom tokenizers, MLflow, AWS
+- id: modeling
+  name: Predictive modeling and evaluation
+  about: Choosing the right model, and testing whether it is really better.
+  skills: XGBoost, scikit-learn, embeddings, hyperparameter search, experiment design, AutoML
+- id: data-engineering
+  name: Data pipelines
+  about: Collecting, cleaning, and validating messy data so it’s ready to model.
+  skills: Python, SQL, Scala, ETL, web scraping, NoSQL and graph databases
+- id: apps
+  name: Applications and automation
+  about: Turning code into tools that people without a technical background can run.
+  skills: FastAPI, Tkinter, PyInstaller, Power Apps, Azure serverless, API integration

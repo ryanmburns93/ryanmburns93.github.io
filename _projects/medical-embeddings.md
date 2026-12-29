@@ -1,13 +1,14 @@
 ---
-title: Word embedding hyperparameter tuning
-group: certilytics
-order: 3
-impact: "Improved AUC and R² by 5% on average across the model suite by retraining its core medical embeddings."
+title: Embedding retraining and evaluation
+group: modeling
+order: 1
+impact: "Lifted AUC and R² by 5% on average across a model suite by tuning the embeddings underneath it."
+context: "Representing medical codes for healthcare prediction models."
 ---
-After Certilytics acquired new patient-level medical utilization data, I led the retraining of the word embeddings underneath its models. The goal was to find the settings that best represent complex medical sequences.
+I led the retraining of a shared embedding layer on newly acquired data. The hard part was proving that a better embedding made every model built on it better.
 
 - **Search:** I ran a grid search across 22 model configurations.
-- **Downstream testing:** for every candidate, I trained four end-to-end models across four pipelines to confirm that better embeddings meant better predictions.
-- **Clinical validation:** I worked with internal clinical experts on a custom clustering challenge to check that the embeddings reflected medical logic.
+- **Downstream testing:** for every candidate, I trained four end-to-end models across four pipelines.
+- **Expert validation:** I designed a clustering challenge with clinical experts to check that the embeddings matched domain logic.
 
 The final configuration became the central embedding layer for most production pipelines.

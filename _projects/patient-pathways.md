@@ -1,13 +1,14 @@
 ---
-title: GenAI patient healthcare pathway modeling
-group: certilytics
+title: Generative models for event sequences
+group: language-models
 order: 1
-impact: "Trained distributed large language models on sequences of health events to learn how diseases progress."
+impact: "Trained distributed large language models, with a custom tokenizer, on sequences of events instead of text."
+context: "Modeling how diseases progress from patient health histories."
 ---
-I trained the models on health condition event sequences, so they learn underlying disease progression pathways the way a language model learns from text. That meant customizing both the tokenizer and the generative models.
+The models learn the patterns in an event sequence the way a language model learns from text. That meant customizing both the tokenizer and the generative models, and distributing the training.
 
-The models support several downstream tasks:
+One approach then supported several downstream tasks:
 
-- Classifying high-cost claimants
-- Rank-ordering providers
-- Analyzing at-risk populations
+- Sequence classification, to find likely high-cost cases
+- Rank ordering of providers
+- Risk analysis across a population
